@@ -1,0 +1,4 @@
+User-agent: *
+Disallow: /
+
+Sitemap: https://cris-suarez.github.io/elmarquez-web/sitemap.xml

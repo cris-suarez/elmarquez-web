@@ -314,3 +314,25 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; line-height: 1.06; let
 }
 
 .hero-cta .bt { text-shadow: none; }
+
+/* Modo oscuro: las secciones crema y papel pasan a azul noche; el marino, el azul y la crema de marca (botones, logo) no cambian. */
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; --soft: #b3c0d4; }
+  .sec-cream { --sbg: #072a4d; background: #072a4d; color: #e9eef7; }
+  .sec-paper { --sbg: #04203f; background: #04203f; color: #e9eef7; }
+  .sec-cream h1, .sec-cream h2, .sec-cream h3, .sec-paper h1, .sec-paper h2, .sec-paper h3 { color: #fff; }
+  .sec-cream, .sec-paper { --blue-ink: #7cc4ff; }
+}
+@media (prefers-color-scheme: dark) {
+  .facts strong, .roominfo h2, .split-txt h2, .two h2, .book h2, .form label > span:first-child { color: var(--cream); }
+}
+@media (prefers-color-scheme: dark) {
+  .form input:not([type="checkbox"]), .form select { color: var(--cream); border-bottom-color: rgb(236 231 222 / 0.55); color-scheme: dark; }
+  .form input::placeholder { color: rgb(236 231 222 / 0.55); }
+  .form select option { background: #072a4d; color: var(--cream); }
+  .sec-cream .bt:not(.bt-solid), .sec-paper .bt:not(.bt-solid) { border-color: var(--cream); color: var(--cream); }
+  .consent input { accent-color: var(--blue); }
+}
+@media (prefers-color-scheme: dark) {
+  .form .bt { background: var(--cream); border-color: var(--cream); color: var(--navy); }
+}
